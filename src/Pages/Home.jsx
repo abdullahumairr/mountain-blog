@@ -1,9 +1,9 @@
 import React, { useEffect, useState } from "react";
-import Header from "../components/Header";
-import Search from "../components/Search";
-import IntroPost from "../components/IntroPost";
-import Blogs from "../components/Blogs";
-import Footer from "../components/Footer";
+import Header from "../components/Header.jsx";
+import Search from "../components/Search.jsx";
+import IntroPost from "../components/IntroPost.jsx";
+import Blogs from "../components/Blogs.jsx";
+import Footer from "../components/Footer.jsx";
 // import GlobalApi from "../services/GlobalApi";
 
 // Import gambar lokal
