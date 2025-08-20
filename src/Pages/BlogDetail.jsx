@@ -97,6 +97,8 @@ const mockBlogPosts = [
   },
 ];
 
+
+
 function BlogDetail() {
   const { id } = useParams();
   const navigate = useNavigate();

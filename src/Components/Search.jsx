@@ -26,6 +26,7 @@ function Search({ selectedTag }) {
     },
   ];
 
+  
   const [activeIndex, setActiveIndex] = useState(0);
   return (
     <div className="flex justify-center mt-8 flex-col px-[70px] md:px-80">
