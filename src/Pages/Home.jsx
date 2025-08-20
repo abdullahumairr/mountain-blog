@@ -145,8 +145,8 @@ function Home() {
 
   return (
     <div className="min-h-screen bg-gray-50">
-      <div className="bg-white shadow-sm">
-        <div className="px-6 md:px-80 py-4">
+      <div className="bg-gray-50 shadow-lg">
+        <div className="px-6  py-4">
           <Header />
         </div>
       </div>
