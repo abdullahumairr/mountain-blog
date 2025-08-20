@@ -4,9 +4,6 @@ import Search from "../components/Search.jsx";
 import IntroPost from "../components/IntroPost.jsx";
 import Blogs from "../components/Blogs.jsx";
 import Footer from "../components/Footer.jsx";
-// import GlobalApi from "../services/GlobalApi";
-
-// Import gambar lokal
 import mtGede1 from "../assets/Images/mt-gede-1.png";
 import mtGede from "../assets/Images/mt-gede.png";
 import mtKerinci1 from "../assets/Images/mt-kerinci-1.png";
@@ -18,7 +15,6 @@ import mtRinjani from "../assets/Images/mt-rinjani.png";
 import mtSlamet1 from "../assets/Images/mt-slamet-1.png";
 import mtSlamet from "../assets/Images/mt-slamet.png";
 
-// Mock data dengan gambar lokal
 const mockBlogPosts = [
   {
     id: 1,

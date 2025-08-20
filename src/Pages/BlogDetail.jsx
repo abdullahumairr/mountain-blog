@@ -1,8 +1,9 @@
+/* eslint-disable react-hooks/exhaustive-deps */
 import React, { useEffect, useState } from "react";
 import { useParams, useNavigate } from "react-router-dom";
 import Header from "../components/Header.jsx";
 import Footer from "../components/Footer.jsx";
-// import GlobalApi from "../services/GlobalApi";
+
 import {
   FaArrowLeft,
   FaCalendarAlt,
@@ -12,7 +13,6 @@ import {
   FaClock,
 } from "react-icons/fa";
 
-// Import gambar lokal
 import mtGede1 from "../assets/Images/mt-gede-1.png";
 import mtGede from "../assets/Images/mt-gede.png";
 import mtKerinci1 from "../assets/Images/mt-kerinci-1.png";
@@ -24,7 +24,6 @@ import mtRinjani from "../assets/Images/mt-rinjani.png";
 import mtSlamet1 from "../assets/Images/mt-slamet-1.png";
 import mtSlamet from "../assets/Images/mt-slamet.png";
 
-// Mock data dengan gambar lokal
 const mockBlogPosts = [
   {
     id: 1,
@@ -127,42 +126,6 @@ function BlogDetail() {
 
       setLoading(false);
     }, 800);
-
-    // Uncomment this when your API is ready:
-    /*
-    GlobalApi.getPost
-      .then((resp) => {
-        const posts = resp.data.data.map((item) => ({
-          id: item.id,
-          title: item.attributes.title,
-          desc: item.attributes.description,
-          tag: item.attributes.tag,
-          coverImage: item.attributes.coverImage.data.attributes.url,
-        }));
-        
-        const foundPost = posts.find(p => p.id.toString() === id);
-        setPost(foundPost);
-        
-        const related = posts
-          .filter(p => p.id.toString() !== id)
-          .slice(0, 3);
-        setRelatedPosts(related);
-        
-        setLoading(false);
-      })
-      .catch(() => {
-        // Fallback to mock data
-        const foundPost = mockBlogPosts.find(p => p.id.toString() === id);
-        setPost(foundPost);
-        
-        const related = mockBlogPosts
-          .filter(p => p.id.toString() !== id)
-          .slice(0, 3);
-        setRelatedPosts(related);
-        
-        setLoading(false);
-      });
-    */
   };
 
   if (loading) {

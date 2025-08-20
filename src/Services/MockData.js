@@ -1,4 +1,3 @@
-// src/data/blogData.js
 import mtGede1 from "../assets/Images/mt-gede-1.png";
 import mtGede from "../assets/Images/mt-gede.png";
 import mtKerinci1 from "../assets/Images/mt-kerinci-1.png";
@@ -83,7 +82,6 @@ export const blogPosts = [
   },
 ];
 
-// Mock API service untuk simulasi loading
 export const mockApiService = {
   getPosts: () => {
     return new Promise((resolve) => {

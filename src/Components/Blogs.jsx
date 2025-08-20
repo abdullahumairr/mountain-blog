@@ -4,14 +4,12 @@ import { useNavigate } from "react-router-dom";
 function Blogs({ posts, selectedTag }) {
   const navigate = useNavigate();
 
-  // Filter posts based on selected tag
   const filteredPosts = selectedTag
     ? posts.filter((post) =>
         post.tag.toLowerCase().includes(selectedTag.toLowerCase())
       )
     : posts;
 
-  // Remove the first post since it's shown in IntroPost
   const remainingPosts = filteredPosts.slice(1);
 
   return (
