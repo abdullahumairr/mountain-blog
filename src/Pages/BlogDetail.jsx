@@ -1,8 +1,8 @@
 /* eslint-disable react-hooks/exhaustive-deps */
 import React, { useEffect, useState } from "react";
 import { useParams, useNavigate } from "react-router-dom";
-import Header from "../components/Header.jsx";
-import Footer from "../components/Footer.jsx";
+import Header from "../Components/Header.jsx";
+import Footer from "../Components/Footer.jsx";
 
 import {
   FaArrowLeft,
@@ -96,8 +96,6 @@ const mockBlogPosts = [
     coverImage: mtSlamet,
   },
 ];
-
-
 
 function BlogDetail() {
   const { id } = useParams();

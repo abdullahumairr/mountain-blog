@@ -1,9 +1,9 @@
 import React, { useEffect, useState } from "react";
-import Header from "../components/Header.jsx";
-import Search from "../components/Search.jsx";
-import IntroPost from "../components/IntroPost.jsx";
-import Blogs from "../components/Blogs.jsx";
-import Footer from "../components/Footer.jsx";
+import Header from "../Components/Header.jsx";
+import Search from "../Components/Search.jsx";
+import IntroPost from "../Components/IntroPost.jsx";
+import Blogs from "../Components/Blogs.jsx";
+import Footer from "../Components/Footer.jsx";
 import mtGede1 from "../assets/Images/mt-gede-1.png";
 import mtGede from "../assets/Images/mt-gede.png";
 import mtKerinci1 from "../assets/Images/mt-kerinci-1.png";
